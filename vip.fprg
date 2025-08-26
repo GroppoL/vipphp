@@ -1,0 +1,34 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="vip"/>
+        <attribute name="authors" value="livia.groppo"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2025-08-26 02:32:37 "/>
+        <attribute name="created" value="bGl2aWEuZ3JvcHBvO1NBTjA2NzQzOTRXMTEtMTsyMDI1LTA4LTI2OyIwMjowNzoxMCAiOzMzMDY="/>
+        <attribute name="edited" value="bGl2aWEuZ3JvcHBvO1NBTjA2NzQzOTRXMTEtMTsyMDI1LTA4LTI2OyIwMjozMjozNyAiOzI7MzQyMg=="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="nome, comum, sim" type="String" array="False" size=""/>
+            <declare name="idade" type="Integer" array="False" size=""/>
+            <declare name="valor, desconto" type="Real" array="False" size=""/>
+            <output expression="&quot;nome do cliente &quot;" newline="True"/>
+            <input variable="nome"/>
+            <output expression="&quot;Valor da compra &quot;" newline="True"/>
+            <input variable="valor"/>
+            <output expression="&quot;Quantos anos voc&#234; tem?&quot;" newline="True"/>
+            <input variable="idade"/>
+            <if expression="idade &gt;= 65">
+                <then>
+                    <assign variable="desconto" expression="valor * 0.10"/>
+                    <output expression="&quot;Cliente &quot; &amp; nome &amp; &quot;Valor da compra &quot; &amp; valor &amp; &quot; valor total &quot; &amp; desconto" newline="True"/>
+                </then>
+                <else>
+                    <output expression="&quot;Cliente &quot; &amp; nome &amp; &quot; Valor total &quot; &amp; valor" newline="True"/>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>
